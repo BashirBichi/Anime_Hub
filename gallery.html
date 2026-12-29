@@ -1,132 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery - Pyramid City Anime Hub</title>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b13"><title>Gallery | Anime Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="pages.css">
 </head>
 <body>
-     <!-- Navigation Bar -->
-     <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container">
-            <a class="navbar-brand" href="#">Pyramid City Anime Hub</a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="anime_directory.html">Anime Directory</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="blog_section.html">Blog</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Login</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Register</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Gallery Section -->
-    <section class="gallery-section">
-        <div class="container">
-            <h2>Gallery</h2>
-            <!-- Filter Options -->
-            <div class="filter-options">
-                <select class="form-control">
-                    <option selected>All Categories</option>
-                    <option>Fan Art</option>
-                    <option>Cosplay</option>
-                    <option>Screenshots</option>
-                </select>
-            </div>
-            <!-- Gallery Grid -->
-            <div class="gallery-grid">
-                <!-- Gallery Item 1 -->
-                <div class="gallery-item fan-art">
-                    <img src="images/fan_art_1.jpg" alt="Fan Art 1">
-                    <div class="overlay">
-                        <a href="images/fan_art_1.jpg" class="btn">View</a>
-                    </div>
-                </div>
-                <!-- Gallery Item 2 (Repeat for other items) -->
-            </div>
-        </div>
-    </section>
-
-    <section class="gallery-section">
-        <div class="container">
-            <h2>Gallery</h2>
-            <!-- Anime Series Buttons -->
-            <div class="anime-buttons">
-                <button class="btn" data-anime="demon-slayer">Demon Slayer</button>
-                <button class="btn" data-anime="jujutsu-kaisen">Jujutsu Kaisen</button>
-                <button class="btn" data-anime="attack-on-titan">Attack on Titan</button>
-                <!-- Add more buttons for other anime series -->
-            </div>
-            <!-- Gallery Grid -->
-            <div class="gallery-grid" id="gallery-grid">
-                <!-- Images will be dynamically loaded here -->
-            </div>
-        </div>
-    </section>
-
-     <!-- Footer -->
-     <footer class="footer mt-5 py-3 bg-light">
-        <div class="container">
-            <span class="text-muted">© Pyramid City Anime Hub 2024.  All rights reserved.</span>
-        </div>
-    </footer>
-</body>
-<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-<script>
-    document.addEventListener("DOMContentLoaded", function() {
-    const galleryGrid = document.getElementById("gallery-grid");
-    const animeButtons = document.querySelectorAll(".anime-buttons .btn");
-
-    animeButtons.forEach(button => {
-        button.addEventListener("click", function() {
-            const anime = this.getAttribute("data-anime");
-            loadGallery(anime);
-        });
-    });
-
-    function loadGallery(anime) {
-        // Clear existing images
-        galleryGrid.innerHTML = "";
-
-        // Load images based on selected anime
-        const images = [
-            { src: `images/${anime}/image1.jpg`, alt: "Image 1" },
-            { src: `images/${anime}/image2.jpg`, alt: "Image 2" },
-            // Add more images for the selected anime
-        ];
-
-        images.forEach(image => {
-            const galleryItem = document.createElement("div");
-            galleryItem.classList.add("gallery-item");
-            galleryItem.innerHTML = `
-                <img src="${image.src}" alt="${image.alt}">
-            `;
-            galleryGrid.appendChild(galleryItem);
-        });
-    }
-
-    // Load default gallery on page load
-    loadGallery("demon-slayer");
-});
-
-</script>
-</html>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">界</span><span>ANIME<span class="brand-accent">HUB</span></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">Home</a><a href="anime_directory.html">Discover</a><a class="active" href="gallery.html">Gallery</a><a href="blog_section.html">Stories</a><a href="community.html">Community</a></nav><div class="header-actions"><a class="login-link" href="community.html">Join the community</a><a class="button button-primary button-small" href="anime_directory.html">Explore anime ↗</a></div></header>
+<main class="page-shell">
+<section class="page-intro gallery-intro"><span class="eyebrow">THE FAN UNIVERSE</span><h1>Made by fans.<br><span>Kept in the gallery.</span></h1><p>Explore memorable anime moments, fan creations and the worlds that bring the community together.</p></section>
+<section class="gallery-toolbar" aria-label="Gallery filters"><div class="gallery-tabs" role="group" aria-label="Filter gallery"><button class="gallery-tab active" data-filter="all">All artwork <span>08</span></button><button class="gallery-tab" data-filter="fan-art">Fan art</button><button class="gallery-tab" data-filter="wallpapers">Wallpapers</button><button class="gallery-tab" data-filter="cosplay">Cosplay</button><button class="gallery-tab" data-filter="moments">Anime moments</button></div><label class="gallery-search"><span>⌕</span><input id="gallery-search" type="search" placeholder="Search the gallery..." aria-label="Search gallery"></label></section>
+<section class="gallery-grid-pro" id="gallery-grid" aria-live="polite">
+<article class="art-card art-tall" data-category="fan-art" data-title="The flame hashira"><div class="art-visual art-flame"><span class="art-mark">炎</span><span class="art-chip">FAN ART</span></div><div class="art-meta"><div><h2>The Flame Hashira</h2><p>Inspired by Demon Slayer</p></div><span class="art-number">01</span></div></article>
+<article class="art-card" data-category="wallpapers" data-title="Cursed energy"><div class="art-visual art-void"><span class="art-mark">呪</span><span class="art-chip">WALLPAPER</span></div><div class="art-meta"><div><h2>Cursed Energy</h2><p>Jujutsu Kaisen universe</p></div><span class="art-number">02</span></div></article>
+<article class="art-card" data-category="moments" data-title="Beyond the walls"><div class="art-visual art-walls"><span class="art-mark">進</span><span class="art-chip">ICONIC MOMENT</span></div><div class="art-meta"><div><h2>Beyond the Walls</h2><p>Attack on Titan</p></div><span class="art-number">03</span></div></article>
+<article class="art-card" data-category="cosplay" data-title="The swordsman"><div class="art-visual art-sword"><span class="art-mark">剣</span><span class="art-chip">COSPLAY</span></div><div class="art-meta"><div><h2>The Swordsman</h2><p>Cosplay spotlight</p></div><span class="art-number">04</span></div></article>
+<article class="art-card" data-category="fan-art" data-title="Straw hat dreams"><div class="art-visual art-sea"><span class="art-mark">海</span><span class="art-chip">FAN ART</span></div><div class="art-meta"><div><h2>Straw Hat Dreams</h2><p>One Piece inspired</p></div><span class="art-number">05</span></div></article>
+<article class="art-card" data-category="wallpapers" data-title="Quiet horizons"><div class="art-visual art-dawn"><span class="art-mark">空</span><span class="art-chip">WALLPAPER</span></div><div class="art-meta"><div><h2>Quiet Horizons</h2><p>Frieren inspired</p></div><span class="art-number">06</span></div></article>
+<article class="art-card" data-category="moments" data-title="The next generation"><div class="art-visual art-leaf"><span class="art-mark">忍</span><span class="art-chip">ICONIC MOMENT</span></div><div class="art-meta"><div><h2>The Next Generation</h2><p>Naruto universe</p></div><span class="art-number">07</span></div></article>
+<article class="art-card" data-category="cosplay" data-title="The volleyball spirit"><div class="art-visual art-court"><span class="art-mark">飛</span><span class="art-chip">COSPLAY</span></div><div class="art-meta"><div><h2>The Volleyball Spirit</h2><p>Haikyu!! inspired</p></div><span class="art-number">08</span></div></article>
+</section><p class="gallery-empty" id="gallery-empty" hidden>No artwork matches that search. Try another keyword or category.</p>
+<section class="gallery-submit"><div><span class="eyebrow">YOUR TURN</span><h2>Have something worth sharing?</h2><p>This gallery is ready for community submissions when member accounts and uploads are connected.</p></div><a class="button button-primary" href="community.html">Meet the community ↗</a></section>
+</main><footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">界</span><span>ANIME<span class="brand-accent">HUB</span></span></a><p>Built for the worlds we love. © Anime Hub</p><a href="community.html">Community ↗</a></footer>
+<script src="app.js"></script><script>
+(()=>{const tabs=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.art-card')],search=document.getElementById('gallery-search'),empty=document.getElementById('gallery-empty');let active='all';function apply(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(card=>{const visible=(active==='all'||card.dataset.category===active)&&card.dataset.title.includes(q);card.hidden=!visible;if(visible)shown++});empty.hidden=shown>0}tabs.forEach(tab=>tab.addEventListener('click',()=>{active=tab.dataset.filter;tabs.forEach(t=>t.classList.toggle('active',t===tab));apply()}));search.addEventListener('input',apply)})();
+</script></body></html>
