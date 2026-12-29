@@ -1,87 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog - Pyramid City Anime Hub</title>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container">
-            <a class="navbar-brand" href="#">Pyramid City Anime Hub</a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="anime_directory.html">Anime Directory</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="blog_section.html">Blog</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Login</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Register</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    <!-- Blog Section -->
-    <section class="blog-section">
-        <div class="container">
-            <h2>Blog</h2>
-            <!-- Blog Post 1 -->
-            <article class="blog-post">
-                <h3>Blog Post Title 1</h3>
-                <p class="meta">Posted on January 1, 2024 by John Doe</p>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam hendrerit finibus massa...</p>
-                <!-- Like, Share, Comment Icons -->
-                <div class="blog-icons">
-                    <a href="#" class="icon"><i class="fas fa-thumbs-up"></i> Like</a>
-                    <a href="#" class="icon"><i class="fas fa-share-alt"></i> Share</a>
-                    <a href="#" class="icon"><i class="fas fa-comment"></i> Comment</a>
-                </div>
-                <!-- Comments -->
-                <div class="comments">
-                    <h4>Comments</h4>
-                    <!-- Comment 1 -->
-                    <div class="comment">
-                        <p><strong>Jane Smith:</strong> Great post! I love this anime.</p>
-                    </div>
-                    <!-- Comment 2 (Repeat for other comments) -->
-                </div>
-                <!-- Comment Form -->
-                <form class="comment-form">
-                    <h4>Leave a Comment</h4>
-                    <div class="form-group">
-                        <input type="text" class="form-control" placeholder="Name" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea class="form-control" placeholder="Your Comment" required></textarea>
-                    </div>
-                    <button type="submit" class="btn">Submit</button>
-                </form>
-            </article>
-            <!-- Blog Post 2 (Repeat for other blog posts) -->
-        </div>
-    </section>
-
-
-     <!-- Footer -->
-     <footer class="footer mt-5 py-3 bg-light">
-        <div class="container">
-            <span class="text-muted">© Pyramid City Anime Hub 2024.  All rights reserved.</span>
-        </div>
-    </footer>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b13">
+<title>Stories | Anime Hub</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="pages.css">
+</head><body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">界</span><span>ANIME<span class="brand-accent">HUB</span></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">Home</a><a href="anime_directory.html">Discover</a><a href="gallery.html">Gallery</a><a class="active" href="blog_section.html">Stories</a><a href="community.html">Community</a></nav><div class="header-actions"><a class="login-link" href="community.html">Join the community</a><a class="button button-primary button-small" href="anime_directory.html">Explore anime ↗</a></div></header>
+<main class="page-shell stories-shell">
+<section class="page-intro stories-intro"><span class="eyebrow">ANIME HUB JOURNAL</span><h1>Stories worth<br><span>staying up for.</span></h1><p>Anime conversations, character deep-dives, watch guides and community perspectives. Find your next rabbit hole.</p></section>
+<section class="story-feature"><div class="story-feature-art"><span class="feature-orbit"></span><span class="feature-kanji">物語</span><span class="art-chip">EDITOR'S PICK</span></div><div class="story-feature-copy"><span class="story-category">FEATURED ANALYSIS · 8 MIN READ</span><h2>Why the best anime stories stay with us long after the final episode</h2><p>Great anime gives us more than a plot. It builds characters we root for, worlds we want to revisit and moments that become part of our own story.</p><a class="story-read" href="#latest-stories">Explore the journal <span>↗</span></a></div></section>
+<section class="stories-heading" id="latest-stories"><div><span class="eyebrow">FRESH FROM THE JOURNAL</span><h2>Latest stories</h2><p>Perspectives, recommendations and conversations from the anime universe.</p></div><label class="gallery-search"><span>⌕</span><input id="story-search" type="search" placeholder="Search stories..." aria-label="Search stories"></label></section>
+<div class="story-layout"><section class="story-feed" id="story-feed">
+<article class="story-card" data-category="analysis" data-title="The quiet strength of frieren"><div class="story-art story-frieren"><span>葬</span></div><div class="story-card-copy"><span class="story-category">CHARACTER ANALYSIS · 6 MIN READ</span><h3>The quiet strength of Frieren</h3><p>What an immortal elf can teach us about time, memory and the people we meet along the way.</p><div class="story-byline"><span class="author-avatar">AH</span><span>Anime Hub Editorial</span><span>•</span><span>Featured perspective</span></div></div></article>
+<article class="story-card" data-category="watch-guides" data-title="Where to start with one piece"><div class="story-art story-pirate"><span>海</span></div><div class="story-card-copy"><span class="story-category">WATCH GUIDE · 5 MIN READ</span><h3>Where to start with One Piece</h3><p>A practical beginner's guide to getting into one of anime's biggest adventures without feeling overwhelmed.</p><div class="story-byline"><span class="author-avatar">AH</span><span>Anime Hub Editorial</span><span>•</span><span>Beginner friendly</span></div></div></article>
+<article class="story-card" data-category="community" data-title="What makes a rivalry unforgettable"><div class="story-art story-rivals"><span>勝</span></div><div class="story-card-copy"><span class="story-category">COMMUNITY DEBATE · 4 MIN READ</span><h3>What makes an anime rivalry unforgettable?</h3><p>Is it the competition, the history or the respect beneath it? Let's unpack what makes rivals iconic.</p><div class="story-byline"><span class="author-avatar">AH</span><span>Anime Hub Editorial</span><span>•</span><span>Discussion starter</span></div></div></article>
+<article class="story-card" data-category="industry" data-title="The art of building an anime world"><div class="story-art story-world"><span>界</span></div><div class="story-card-copy"><span class="story-category">ANIME CULTURE · 7 MIN READ</span><h3>The art of building an anime world</h3><p>From visual identity to tiny background details, the craft that makes fictional worlds feel alive.</p><div class="story-byline"><span class="author-avatar">AH</span><span>Anime Hub Editorial</span><span>•</span><span>Behind the craft</span></div></div></article>
+</section><aside class="stories-sidebar"><div class="sidebar-panel"><span class="eyebrow">BROWSE BY TOPIC</span><h3>Find your angle.</h3><button class="topic-filter active" data-topic="all">All stories <span>04</span></button><button class="topic-filter" data-topic="analysis">Character analysis <span>01</span></button><button class="topic-filter" data-topic="watch-guides">Watch guides <span>01</span></button><button class="topic-filter" data-topic="community">Community debates <span>01</span></button><button class="topic-filter" data-topic="industry">Anime culture <span>01</span></button></div><div class="sidebar-note"><span class="note-icon">✦</span><h3>Your take belongs here.</h3><p>Stories are currently editorial samples. Community publishing and comments will connect when the backend is integrated.</p><a href="community.html">Join the conversation ↗</a></div></aside></div>
+<p class="gallery-empty" id="stories-empty" hidden>No stories match your search. Try a different phrase or topic.</p>
+</main><footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">界</span><span>ANIME<span class="brand-accent">HUB</span></span></a><p>Built for the worlds we love. © Anime Hub</p><a href="community.html">Community ↗</a></footer>
+<script src="app.js"></script><script>
+(()=>{const cards=[...document.querySelectorAll('.story-card')],filters=[...document.querySelectorAll('[data-topic]')],search=document.getElementById('story-search'),empty=document.getElementById('stories-empty');let topic='all';function apply(){const q=search.value.trim().toLowerCase();let count=0;cards.forEach(card=>{const show=(topic==='all'||card.dataset.category===topic)&&card.dataset.title.includes(q);card.hidden=!show;if(show)count++});empty.hidden=count>0}filters.forEach(button=>button.addEventListener('click',()=>{topic=button.dataset.topic;filters.forEach(item=>item.classList.toggle('active',item===button));apply()}));search.addEventListener('input',apply)})();
+</script></body></html>
